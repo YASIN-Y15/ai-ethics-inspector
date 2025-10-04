@@ -1,0 +1,52 @@
+AI ETHICS INSPECTION REPORT
+Inspector: Yasin Yusufu
+Course: AI Safaris Camp
+Date: 1/10/2025
+
+INTRODUCTION
+As a Responsible AI Inspector, I have investigated two real-world AI 
+scenarios to identify ethical concerns and propose responsible improvements.
+
+==================================
+CASE 1: HIRING BOT ANALYSIS
+==================================
+
+🔍 WHAT'S HAPPENING:
+A company is using an AI system to screen job applicants. The AI analyzes 
+resumes and application data to select candidates for further review.
+
+⚠️ WHAT'S PROBLEMATIC:
+• Gender Bias: The AI disproportionately rejects female applicants with career gaps
+• Unfair Evaluation: Career gaps (for maternity, family care, etc.) are penalized
+• Lack of Transparency: No clear explanation for rejection decisions
+• Discrimination: Reinforces existing workplace inequalities
+
+💡 IMPROVEMENT IDEA:
+Implement a bias-detection algorithm that regularly audits the hiring AI. 
+Add human oversight for final decisions and provide clear feedback to 
+rejected applicants about the reasons for their rejection.
+
+==================================
+CASE 2: SCHOOL PROCTORING AI ANALYSIS
+==================================
+
+🔍 WHAT'S HAPPENING:
+An AI system monitors students during online exams using webcam footage, 
+analyzing eye movements to detect potential cheating behavior.
+
+⚠️ WHAT'S PROBLEMATIC:
+• Neurodiversity Discrimination: Flags students with ADHD, autism, or other conditions
+• False Positives: Innocent students are wrongly accused of cheating
+• Privacy Concerns: Constant video monitoring invades student privacy
+• Stress and Anxiety: Creates hostile testing environments
+
+💡 IMPROVEMENT IDEA:
+Develop a multi-factor assessment system that considers typing patterns, 
+answer consistency, and time management alongside eye movement. Include 
+human proctors for final decisions and provide alternative assessment 
+methods for neurodivergent students.
+
+CONCLUSION
+These cases highlight the critical need for ethical AI design that 
+prioritizes fairness, transparency, and inclusivity in real-world 
+applications.

@@ -1,0 +1,41 @@
+🕵️‍♂️ AI ETHICS DETECTIVE DIARIES
+By Yasin Yusufu | AI Safaris Camp | 1/10/2025
+
+Hey tech enthusiasts! 👋 
+
+Today I'm wearing my AI Inspector hat and investigating two real-world 
+cases where artificial intelligence needs a serious ethics checkup!
+
+🔍 CASE 1: THE HIRING BOT THAT DISLIKES CAREER BREAKS
+
+So there's this company using AI to hire people... sounds efficient, right? 
+WRONG! This bot has a nasty habit of rejecting women who dare to take 
+time off for things like, you know, HAVING BABIES! 🤰
+
+The problem? The AI learned from historical data that mostly men got 
+promoted, so now it thinks women with career gaps = bad candidates. 
+Talk about biased algorithms!
+
+My prescription? 📝
+- Train the AI on more diverse data
+- Add human oversight for final decisions
+- Regular bias check-ups for the algorithm
+
+🔍 CASE 2: THE CHEATING DETECTOR THAT CAN'T READ THE ROOM
+
+Meet the school AI that watches students' every blink during exams! 
+This digital hall monitor flags anyone with "suspicious" eye movements 
+as cheaters. But here's the kicker – it keeps accusing neurodivergent 
+students who just process information differently! 🧠
+
+The issue? One-size-fits-all AI doesn't work for brains that work differently.
+
+My solution? 🎯
+- Multiple detection methods (not just eye tracking)
+- Human teachers make final calls
+- Alternative assessment options
+
+Moral of the story? AI is powerful, but it needs our human wisdom to 
+keep it ethical and fair! 🌟
+
+#AIethics #ResponsibleAI #TechForGood

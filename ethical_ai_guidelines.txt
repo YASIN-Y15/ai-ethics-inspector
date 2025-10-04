@@ -1,0 +1,49 @@
+ETHICAL AI GUIDELINES FOR DEVELOPERS
+Prepared by: Yasin Yusufu
+Course: AI Safaris Camp
+Date: 1/10/2025
+
+🌟 7 PRINCIPLES FOR RESPONSIBLE AI DEVELOPMENT:
+
+1. FAIRNESS & NON-DISCRIMINATION
+   - Test AI systems for bias against different demographic groups
+   - Ensure equal treatment regardless of gender, age, ethnicity, or ability
+   - Regularly audit algorithms for discriminatory patterns
+
+2. TRANSPARENCY & EXPLAINABILITY
+   - Make AI decisions understandable to users
+   - Provide clear reasons for automated decisions
+   - Avoid "black box" systems that can't be explained
+
+3. PRIVACY & DATA PROTECTION
+   - Collect only necessary user data
+   - Implement strong encryption and security measures
+   - Allow users to control their personal information
+
+4. ACCOUNTABILITY & OVERSIGHT
+   - Maintain human oversight of AI systems
+   - Establish clear responsibility for AI decisions
+   - Create channels for appeal and correction
+
+5. SAFETY & RELIABILITY
+   - Thoroughly test AI systems before deployment
+   - Build in fail-safes and emergency stops
+   - Monitor performance continuously
+
+6. INCLUSIVITY & ACCESSIBILITY
+   - Design for users with diverse abilities and backgrounds
+   - Consider different cultural contexts and languages
+   - Ensure interfaces are accessible to all
+
+7. SOCIAL BENEFIT & SUSTAINABILITY
+   - Prioritize applications that benefit society
+   - Consider environmental impact of AI systems
+   - Promote sustainable technology practices
+
+🛠️ PRACTICAL IMPLEMENTATION TIPS:
+• Conduct bias audits every 3 months
+• Include diverse teams in AI development
+• Provide AI ethics training for developers
+• Establish external review boards
+
+"Technology should serve humanity, not the other way around."
