@@ -10,11 +10,8 @@ system that discriminates against neurodivergent students.
 👤 AUTHOR:
 Yasin Yusufu
 
-🎓 COURSE:
-AI Safaris Camp
-
 📅 DATE:
-1/10/2025
+18/11/2025
 
 📁 PROJECT STRUCTURE:
 AI_Ethics_Inspector_Project/
